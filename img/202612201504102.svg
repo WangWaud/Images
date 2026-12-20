@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M543 332 L554 332 L554 344 L543 344 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path d="M1061 332 L1072 332 L1072 344 L1061 344 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path d="M809 507 L809 518 L797 518 L797 507 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path d="M202 622 L213 622 L213 634 L202 634 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <path d="M351 622 L362 622 L362 634 L351 634 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-6">
+      <path d="M543 622 L554 622 L554 634 L543 634 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-7">
+      <path d="M731 622 L742 622 L742 634 L731 634 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-8">
+      <path d="M873 622 L884 622 L884 634 L873 634 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-9">
+      <path d="M1061 622 L1072 622 L1072 634 L1061 634 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-10">
+      <path d="M1249 622 L1260 622 L1260 634 L1249 634 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-11">
+      <path d="M1410 622 L1421 622 L1421 634 L1410 634 Z"/>
+    </clipPath>
+  </defs>
+  <title>asv6-strategy-iii.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 65 79)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="46" font-weight="bold" fill="#192423"><tspan x="0" y="0">Strategy III: Comparative genomics-guided enrichment</tspan></text>
+    <text transform="matrix(1 0 0 1 65 218)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#192423"><tspan x="0" y="0">Compare five genomes</tspan></text>
+    <text transform="matrix(1 0 0 1 65 248)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" fill="#516561"><tspan x="0" y="0">ASV6-like </tspan><tspan x="93.369" y="0" font-style="italic">Sphingobium</tspan><tspan x="210.117" y="0"> strains</tspan></text>
+    <g>
+      <text transform="matrix(1 0 0 1 267 275)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#476252" text-anchor="middle"><tspan x="0" y="0">PL1_2</tspan></text>
+      <text transform="matrix(1 0 0 1 334 275)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#476252" text-anchor="middle"><tspan x="0" y="0">PL11_1</tspan></text>
+      <text transform="matrix(1 0 0 1 401 275)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#476252" text-anchor="middle"><tspan x="0" y="0">GH43_1</tspan></text>
+    </g>
+    <path d="M240 282 L426 282 C430.971 282 435 286.029 435 291 L435 398 C435 402.971 430.971 407 426 407 L240 407 C235.029 407 231 402.971 231 398 L231 291 C231 286.029 235.029 282 240 282 Z" fill="#f3f8f4" stroke="#70a17e" stroke-width="2" stroke-dasharray="6 5"/>
+    <g>
+      <text transform="matrix(1 0 0 1 67 305)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#192423"><tspan x="0" y="0">41R9</tspan></text>
+      <text transform="matrix(1 0 0 1 67 328)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#192423"><tspan x="0" y="0">G0208</tspan></text>
+      <text transform="matrix(1 0 0 1 67 351)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#192423"><tspan x="0" y="0">Sph08</tspan></text>
+      <text transform="matrix(1 0 0 1 67 374)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#192423"><tspan x="0" y="0">Sph10</tspan></text>
+      <text transform="matrix(1 0 0 1 67 397)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#192423"><tspan x="0" y="0">Sph11</tspan></text>
+    </g>
+    <g>
+      <path d="M252 289 L282 289 C284.209 289 286 290.791 286 293 L286 304 C286 306.209 284.209 308 282 308 L252 308 C249.791 308 248 306.209 248 304 L248 293 C248 290.791 249.791 289 252 289 Z" fill="#588d68"/>
+      <path d="M319 289 L349 289 C351.209 289 353 290.791 353 293 L353 304 C353 306.209 351.209 308 349 308 L319 308 C316.791 308 315 306.209 315 304 L315 293 C315 290.791 316.791 289 319 289 Z" fill="#588d68"/>
+      <path d="M386 289 L416 289 C418.209 289 420 290.791 420 293 L420 304 C420 306.209 418.209 308 416 308 L386 308 C383.791 308 382 306.209 382 304 L382 293 C382 290.791 383.791 289 386 289 Z" fill="#588d68"/>
+    </g>
+    <g>
+      <path d="M252 312 L282 312 C284.209 312 286 313.791 286 316 L286 327 C286 329.209 284.209 331 282 331 L252 331 C249.791 331 248 329.209 248 327 L248 316 C248 313.791 249.791 312 252 312 Z" fill="#588d68"/>
+      <path d="M319 312 L349 312 C351.209 312 353 313.791 353 316 L353 327 C353 329.209 351.209 331 349 331 L319 331 C316.791 331 315 329.209 315 327 L315 316 C315 313.791 316.791 312 319 312 Z" fill="#588d68"/>
+      <path d="M386 312 L416 312 C418.209 312 420 313.791 420 316 L420 327 C420 329.209 418.209 331 416 331 L386 331 C383.791 331 382 329.209 382 327 L382 316 C382 313.791 383.791 312 386 312 Z" fill="#588d68"/>
+    </g>
+    <g>
+      <path d="M252 335 L282 335 C284.209 335 286 336.791 286 339 L286 350 C286 352.209 284.209 354 282 354 L252 354 C249.791 354 248 352.209 248 350 L248 339 C248 336.791 249.791 335 252 335 Z" fill="#588d68"/>
+      <path d="M319 335 L349 335 C351.209 335 353 336.791 353 339 L353 350 C353 352.209 351.209 354 349 354 L319 354 C316.791 354 315 352.209 315 350 L315 339 C315 336.791 316.791 335 319 335 Z" fill="#588d68"/>
+      <path d="M386 335 L416 335 C418.209 335 420 336.791 420 339 L420 350 C420 352.209 418.209 354 416 354 L386 354 C383.791 354 382 352.209 382 350 L382 339 C382 336.791 383.791 335 386 335 Z" fill="#588d68"/>
+    </g>
+    <g>
+      <path d="M252 358 L282 358 C284.209 358 286 359.791 286 362 L286 373 C286 375.209 284.209 377 282 377 L252 377 C249.791 377 248 375.209 248 373 L248 362 C248 359.791 249.791 358 252 358 Z" fill="#588d68"/>
+      <path d="M319 358 L349 358 C351.209 358 353 359.791 353 362 L353 373 C353 375.209 351.209 377 349 377 L319 377 C316.791 377 315 375.209 315 373 L315 362 C315 359.791 316.791 358 319 358 Z" fill="#588d68"/>
+      <path d="M386 358 L416 358 C418.209 358 420 359.791 420 362 L420 373 C420 375.209 418.209 377 416 377 L386 377 C383.791 377 382 375.209 382 373 L382 362 C382 359.791 383.791 358 386 358 Z" fill="#588d68"/>
+    </g>
+    <g>
+      <path d="M252 381 L282 381 C284.209 381 286 382.791 286 385 L286 396 C286 398.209 284.209 400 282 400 L252 400 C249.791 400 248 398.209 248 396 L248 385 C248 382.791 249.791 381 252 381 Z" fill="#588d68"/>
+      <path d="M319 381 L349 381 C351.209 381 353 382.791 353 385 L353 396 C353 398.209 351.209 400 349 400 L319 400 C316.791 400 315 398.209 315 396 L315 385 C315 382.791 316.791 381 319 381 Z" fill="#588d68"/>
+      <path d="M386 381 L416 381 C418.209 381 420 382.791 420 385 L420 396 C420 398.209 418.209 400 416 400 L386 400 C383.791 400 382 398.209 382 396 L382 385 C382 382.791 383.791 381 386 381 Z" fill="#588d68"/>
+    </g>
+    <text transform="matrix(1 0 0 1 65 441)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561"><tspan x="0" y="0">Examples of shared dbCAN enzyme families</tspan></text>
+    <path d="M489 338 L552 338" fill="#192423" stroke="#687476" stroke-width="2.3"/>
+    <g clip-path="url(#clip-path-1)">
+      <path d="M545 333 L552 338 L545 343" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <text transform="matrix(1 0 0 1 586 218)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#192423"><tspan x="0" y="0">Infer pectin-use modules</tspan></text>
+      <path d="M599 277 L599 409 M599 277 L622 277 M599 343 L622 343 M599 409 L622 409" fill="none" stroke="#6c9d7d" stroke-width="3"/>
+      <path d="M605.5 343 C605.5 346.59 602.59 349.5 599 349.5 C595.41 349.5 592.5 346.59 592.5 343 C592.5 339.41 595.41 336.5 599 336.5 C602.59 336.5 605.5 339.41 605.5 343 Z" fill="#588d68"/>
+      <g>
+        <path d="M631 245 L1012 245 C1016.971 245 1021 249.029 1021 254 L1021 295 C1021 299.971 1016.971 304 1012 304 L631 304 C626.029 304 622 299.971 622 295 L622 254 C622 249.029 626.029 245 631 245 Z" fill="#e5f0e8" stroke="#cfdfd4" stroke-width="1.2"/>
+        <path d="M631 311 L1012 311 C1016.971 311 1021 315.029 1021 320 L1021 361 C1021 365.971 1016.971 370 1012 370 L631 370 C626.029 370 622 365.971 622 361 L622 320 C622 315.029 626.029 311 631 311 Z" fill="#e5f0e8" stroke="#cfdfd4" stroke-width="1.2"/>
+        <path d="M631 377 L1012 377 C1016.971 377 1021 381.029 1021 386 L1021 427 C1021 431.971 1016.971 436 1012 436 L631 436 C626.029 436 622 431.971 622 427 L622 386 C622 381.029 626.029 377 631 377 Z" fill="#e5f0e8" stroke="#cfdfd4" stroke-width="1.2"/>
+      </g>
+      <g>
+        <text transform="matrix(1 0 0 1 640 271)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#192423"><tspan x="0" y="0">Homogalacturonan</tspan></text>
+        <text transform="matrix(1 0 0 1 640 337)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#192423"><tspan x="0" y="0">Rhamnogalacturonan I backbone</tspan></text>
+        <text transform="matrix(1 0 0 1 640 403)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#192423"><tspan x="0" y="0">Arabinan and galactan side chains</tspan></text>
+      </g>
+      <g>
+        <text transform="matrix(1 0 0 1 640 293)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="17" fill="#426451"><tspan x="0" y="0">PL1_2 · PL22_2 · GH28</tspan></text>
+        <text transform="matrix(1 0 0 1 640 359)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="17" fill="#426451"><tspan x="0" y="0">PL11_1 · PL26 · PL42 · GH105 · GH106 · CE12</tspan></text>
+        <text transform="matrix(1 0 0 1 640 425)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="17" fill="#426451"><tspan x="0" y="0">GH2 · GH35 · GH43 · GH51_1 · GH53</tspan></text>
+      </g>
+    </g>
+    <path d="M1034 338 L1070 338" fill="#192423" stroke="#687476" stroke-width="2.3"/>
+    <g clip-path="url(#clip-path-2)">
+      <path d="M1063 333 L1070 338 L1063 343" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <text transform="matrix(1 0 0 1 1096 218)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#192423"><tspan x="0" y="0">Test carbon sources</tspan></text>
+      <path d="M1107 236 L1226 236 C1232.075 236 1237 240.925 1237 247 L1237 405 C1237 411.075 1232.075 416 1226 416 L1107 416 C1100.925 416 1096 411.075 1096 405 L1096 247 C1096 240.925 1100.925 236 1107 236 Z" fill="#f3f8f4" stroke="#92b59c" stroke-width="1.7"/>
+      <g>
+        <path d="M1150 248 L1182 248 C1186.418 248 1190 251.582 1190 256 L1190 304 C1190 308.418 1186.418 312 1182 312 L1150 312 C1145.582 312 1142 308.418 1142 304 L1142 256 C1142 251.582 1145.582 248 1150 248 Z" fill="#f6f8f8" stroke="#8a9bab" stroke-width="2.6"/>
+        <path d="M1148 281 C1160 278.333 1172 278.333 1184 281 L1184 301 C1184 304.333 1182.333 306 1179 306 L1153 306 C1149.667 306 1148 304.333 1148 301 Z" fill="#dbc690"/>
+        <path d="M1143 258 L1189 258" fill="none" stroke="#8a9bab" stroke-width="2.6"/>
+      </g>
+      <g>
+        <path d="M1299 248 L1331 248 C1335.418 248 1339 251.582 1339 256 L1339 304 C1339 308.418 1335.418 312 1331 312 L1299 312 C1294.582 312 1291 308.418 1291 304 L1291 256 C1291 251.582 1294.582 248 1299 248 Z" fill="#f6f8f8" stroke="#8a9bab" stroke-width="2.6"/>
+        <path d="M1297 281 C1309 278.333 1321 278.333 1333 281 L1333 301 C1333 304.333 1331.333 306 1328 306 L1302 306 C1298.667 306 1297 304.333 1297 301 Z" fill="#dbc690"/>
+        <path d="M1292 258 L1338 258" fill="none" stroke="#8a9bab" stroke-width="2.6"/>
+      </g>
+      <g>
+        <path d="M1452 248 L1484 248 C1488.418 248 1492 251.582 1492 256 L1492 304 C1492 308.418 1488.418 312 1484 312 L1452 312 C1447.582 312 1444 308.418 1444 304 L1444 256 C1444 251.582 1447.582 248 1452 248 Z" fill="#f6f8f8" stroke="#8a9bab" stroke-width="2.6"/>
+        <path d="M1450 281 C1462 278.333 1474 278.333 1486 281 L1486 301 C1486 304.333 1484.333 306 1481 306 L1455 306 C1451.667 306 1450 304.333 1450 301 Z" fill="#dbc690"/>
+        <path d="M1445 258 L1491 258" fill="none" stroke="#8a9bab" stroke-width="2.6"/>
+      </g>
+      <g>
+        <text transform="matrix(1 0 0 1 1166 342)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Pectin</tspan></text>
+        <text transform="matrix(1 0 0 1 1315 342)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">NaPGA</tspan></text>
+        <text transform="matrix(1 0 0 1 1468 342)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">D-GalA</tspan></text>
+      </g>
+      <g>
+        <text transform="matrix(1 0 0 1 1166 370)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">All 5 grew</tspan></text>
+        <text transform="matrix(1 0 0 1 1315 370)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Near no-carbon</tspan></text>
+        <text transform="matrix(1 0 0 1 1315 393)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">control</tspan></text>
+        <text transform="matrix(1 0 0 1 1468 370)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">4 clear responses,</tspan></text>
+        <text transform="matrix(1 0 0 1 1468 393)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">1 weak response</tspan></text>
+      </g>
+      <text transform="matrix(1 0 0 1 1166 399)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#477855" text-anchor="middle"><tspan x="0" y="0">Selected</tspan></text>
+      <text transform="matrix(1 0 0 1 1096 445)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561"><tspan x="0" y="0">Controls · no-carbon MM and succinate</tspan></text>
+    </g>
+    <path d="M65 476 L1535 476" fill="#192423" stroke="#dce4e0" stroke-width="1.5"/>
+    <path d="M1095 405 L1067 405 L1067 493 L803 493 L803 516" fill="none" stroke="#538467" stroke-width="2.6" stroke-linejoin="round"/>
+    <g clip-path="url(#clip-path-3)">
+      <path d="M808 509 L803 516 L798 509" fill="none" stroke="#538467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text transform="matrix(1 0 0 1 65 510)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#477855" letter-spacing="1.5"><tspan x="0" y="0">MAIZE LEAF ENRICHMENT AND ISOLATE SCREENING</tspan></text>
+    <text transform="matrix(1 0 0 1 65 550)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#192423"><tspan x="0" y="0">Prepare leaf suspension</tspan></text>
+    <g>
+      <path d="M95 658 C90 617 117 594 161 585 C159 626 138 654 95 658 Z" fill="#bdcf94" stroke="#6b925a" stroke-width="2.7"/>
+      <path d="M82 665 C105.333 652.333 129 629 153 595 M111 647 L108 627 M123 637 L144 633 M134 622 L133 605" fill="none" stroke="#618752" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <g>
+      <path d="M242 644 L299 644 L290 655 L251 655 Z" fill="#e6ebee" stroke="#8497a3" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M227 622 L312 622 C308.667 638 296.667 646.667 276 648 L263 648 C243 646.667 231 638 227 622 Z" fill="#eaf0f1" stroke="#8497a3" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M312 622 C312 626.971 293.196 631 270 631 C246.804 631 228 626.971 228 622 C228 617.029 246.804 613 270 613 C293.196 613 312 617.029 312 622 Z" fill="#f8fbfa" stroke="#8497a3" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M250 623 L267 619 L283 623 L275 626 L257 626 Z" fill="#abc18b"/>
+      <path d="M271 622 C267.667 619.333 267.333 616.333 270 613 L299 582 C302.333 578.667 306 579 310 583 C313.333 586.333 313.667 589.667 311 593 L282 622 C278.667 625.333 275 625.333 271 622 Z" fill="#d6e2e7" stroke="#8497a3" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <path d="M381 593 L409 593 L409 649 C407 654.333 402.333 659.667 395 665 C387.667 659.667 383 654.333 381 649 Z" fill="#f5f7f8" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M385 634 C391.667 632 398.333 632 405 634 L405 648 C403.667 652 400.333 656 395 660 C389.667 656 386.333 652 385 648 Z" fill="#dce9e2"/>
+      <path d="M380 587 L410 587 C411.105 587 412 587.895 412 589 L412 594 C412 595.105 411.105 596 410 596 L380 596 C378.895 596 378 595.105 378 594 L378 589 C378 587.895 378.895 587 380 587 Z" fill="#e6ecef" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <path d="M418 593 L446 593 L446 649 C444 654.333 439.333 659.667 432 665 C424.667 659.667 420 654.333 418 649 Z" fill="#f5f7f8" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M422 634 C428.667 632 435.333 632 442 634 L442 648 C440.667 652 437.333 656 432 660 C426.667 656 423.333 652 422 648 Z" fill="#dce9e2"/>
+      <path d="M417 587 L447 587 C448.105 587 449 587.895 449 589 L449 594 C449 595.105 448.105 596 447 596 L417 596 C415.895 596 415 595.105 415 594 L415 589 C415 587.895 415.895 587 417 587 Z" fill="#e6ecef" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <path d="M424 651 C429.333 648.333 434.667 648.333 440 651 L432 658 Z" fill="#588d68"/>
+    <path d="M181 628 L211 628" fill="#192423" stroke="#687476" stroke-width="2"/>
+    <g clip-path="url(#clip-path-4)">
+      <path d="M204 623 L211 628 L204 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M324 628 L360 628" fill="#192423" stroke="#687476" stroke-width="2"/>
+    <g clip-path="url(#clip-path-5)">
+      <path d="M353 623 L360 628 L353 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <g>
+        <text transform="matrix(1 0 0 1 126 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">B73 and Mo17</tspan></text>
+        <text transform="matrix(1 0 0 1 268 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Homogenize</tspan></text>
+        <text transform="matrix(1 0 0 1 414 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Pellet cells</tspan></text>
+      </g>
+      <g>
+        <text transform="matrix(1 0 0 1 126 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Pool L3 + L4</tspan></text>
+        <text transform="matrix(1 0 0 1 126 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">1:2 by genotype</tspan></text>
+        <text transform="matrix(1 0 0 1 268 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Grind in PBS</tspan></text>
+        <text transform="matrix(1 0 0 1 268 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">and filter</tspan></text>
+        <text transform="matrix(1 0 0 1 414 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Two-step</tspan></text>
+        <text transform="matrix(1 0 0 1 414 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">centrifugation</tspan></text>
+      </g>
+    </g>
+    <path d="M487 628 L552 628" fill="#192423" stroke="#687476" stroke-width="2.3"/>
+    <g clip-path="url(#clip-path-6)">
+      <path d="M545 623 L552 628 L545 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text transform="matrix(1 0 0 1 586 550)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#192423"><tspan x="0" y="0">Enrich in pectin and plate</tspan></text>
+    <g>
+      <path d="M640 584 L662 584 L662 611 L683 649 C686.333 656.333 684 660 676 660 L626 660 C618 660 615.667 656.333 619 649 L640 611 Z" fill="#f7f9fa" stroke="#8598a8" stroke-width="2.7" stroke-linejoin="round"/>
+      <path d="M630 637 C637.333 634.333 644.333 634.333 651 637 C659 640.333 666 640.333 672 637 L679 651 C681 654.333 679.667 656 675 656 L627 656 C622.333 656 621 654.333 623 651 Z" fill="#dbc690"/>
+      <path d="M638 583 L664 583" fill="#192423" stroke="#8598a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M645 644 C645 645.657 643.657 647 642 647 C640.343 647 639 645.657 639 644 C639 642.343 640.343 641 642 641 C643.657 641 645 642.343 645 644 Z" fill="#f7f2e4"/>
+      <path d="M663.5 649 C663.5 650.381 662.381 651.5 661 651.5 C659.619 651.5 658.5 650.381 658.5 649 C658.5 647.619 659.619 646.5 661 646.5 C662.381 646.5 663.5 647.619 663.5 649 Z" fill="#f7f2e4"/>
+    </g>
+    <g>
+      <g>
+        <path d="M756 595 L784 595 L784 651 C782 656.333 777.333 661.667 770 667 C762.667 661.667 758 656.333 756 651 Z" fill="#f5f7f8" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M760 636 C766.667 634 773.333 634 780 636 L780 650 C778.667 654 775.333 658 770 662 C764.667 658 761.333 654 760 650 Z" fill="#dce9e2"/>
+        <path d="M755 589 L785 589 C786.105 589 787 589.895 787 591 L787 596 C787 597.105 786.105 598 785 598 L755 598 C753.895 598 753 597.105 753 596 L753 591 C753 589.895 753.895 589 755 589 Z" fill="#e6ecef" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+      </g>
+      <g>
+        <path d="M793 595 L821 595 L821 651 C819 656.333 814.333 661.667 807 667 C799.667 661.667 795 656.333 793 651 Z" fill="#f5f7f8" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M797 636 C803.667 634 810.333 634 817 636 L817 650 C815.667 654 812.333 658 807 662 C801.667 658 798.333 654 797 650 Z" fill="#dce9e2"/>
+        <path d="M792 589 L822 589 C823.105 589 824 589.895 824 591 L824 596 C824 597.105 823.105 598 822 598 L792 598 C790.895 598 790 597.105 790 596 L790 591 C790 589.895 790.895 589 792 589 Z" fill="#e6ecef" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+      </g>
+      <g>
+        <path d="M830 595 L858 595 L858 651 C856 656.333 851.333 661.667 844 667 C836.667 661.667 832 656.333 830 651 Z" fill="#f5f7f8" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M834 636 C840.667 634 847.333 634 854 636 L854 650 C852.667 654 849.333 658 844 662 C838.667 658 835.333 654 834 650 Z" fill="#dce9e2"/>
+        <path d="M829 589 L859 589 C860.105 589 861 589.895 861 591 L861 596 C861 597.105 860.105 598 859 598 L829 598 C827.895 598 827 597.105 827 596 L827 591 C827 589.895 827.895 589 829 589 Z" fill="#e6ecef" stroke="#8598a8" stroke-width="2.5" stroke-linejoin="round"/>
+      </g>
+      <path d="M775 649 C775 651.761 772.761 654 770 654 C767.239 654 765 651.761 765 649 C765 646.239 767.239 644 770 644 C772.761 644 775 646.239 775 649 Z" fill="#719e7e"/>
+      <path d="M810.9 649 C810.9 651.154 809.154 652.9 807 652.9 C804.846 652.9 803.1 651.154 803.1 649 C803.1 646.846 804.846 645.1 807 645.1 C809.154 645.1 810.9 646.846 810.9 649 Z" fill="#82a88c"/>
+      <path d="M846.5 649 C846.5 650.381 845.381 651.5 844 651.5 C842.619 651.5 841.5 650.381 841.5 649 C841.5 647.619 842.619 646.5 844 646.5 C845.381 646.5 846.5 647.619 846.5 649 Z" fill="#8eb095"/>
+    </g>
+    <g>
+      <g>
+        <path d="M965 620 C965 636.016 947.987 649 927 649 C906.013 649 889 636.016 889 620 C889 603.984 906.013 591 927 591 C947.987 591 965 603.984 965 620 Z" fill="#f5ecd7" stroke="#899aa8" stroke-width="2.5"/>
+        <path d="M965 614 C965 628.912 947.987 641 927 641 C906.013 641 889 628.912 889 614 C889 599.088 906.013 587 927 587 C947.987 587 965 599.088 965 614 Z" fill="#fcf6e8" stroke="#899aa8" stroke-width="2.5"/>
+        <path d="M958 614 C958 625.598 944.121 635 927 635 C909.879 635 896 625.598 896 614 C896 602.402 909.879 593 927 593 C944.121 593 958 602.402 958 614 Z" fill="none" stroke="#e7d6aa" stroke-width="1.5"/>
+      </g>
+      <g>
+        <path d="M1000 641 C1000 657.016 982.987 670 962 670 C941.013 670 924 657.016 924 641 C924 624.984 941.013 612 962 612 C982.987 612 1000 624.984 1000 641 Z" fill="#f5ecd7" stroke="#899aa8" stroke-width="2.5"/>
+        <path d="M1000 635 C1000 649.912 982.987 662 962 662 C941.013 662 924 649.912 924 635 C924 620.088 941.013 608 962 608 C982.987 608 1000 620.088 1000 635 Z" fill="#fcf6e8" stroke="#899aa8" stroke-width="2.5"/>
+        <path d="M993 635 C993 646.598 979.121 656 962 656 C944.879 656 931 646.598 931 635 C931 623.402 944.879 614 962 614 C979.121 614 993 623.402 993 635 Z" fill="none" stroke="#e7d6aa" stroke-width="1.5"/>
+      </g>
+      <g>
+        <path d="M920.8 603 C920.8 604.546 919.546 605.8 918 605.8 C916.454 605.8 915.2 604.546 915.2 603 C915.2 601.454 916.454 600.2 918 600.2 C919.546 600.2 920.8 601.454 920.8 603 Z" fill="#bf9958"/>
+        <path d="M906 613 C906 614.657 904.657 616 903 616 C901.343 616 900 614.657 900 613 C900 611.343 901.343 610 903 610 C904.657 610 906 611.343 906 613 Z" fill="#bf9958"/>
+        <path d="M938.7 601 C938.7 602.491 937.491 603.7 936 603.7 C934.509 603.7 933.3 602.491 933.3 601 C933.3 599.509 934.509 598.3 936 598.3 C937.491 598.3 938.7 599.509 938.7 601 Z" fill="#bf9958"/>
+        <path d="M951.7 632 C951.7 633.491 950.491 634.7 949 634.7 C947.509 634.7 946.3 633.491 946.3 632 C946.3 630.509 947.509 629.3 949 629.3 C950.491 629.3 951.7 630.509 951.7 632 Z" fill="#bf9958"/>
+        <path d="M974.4 630 C974.4 631.878 972.878 633.4 971 633.4 C969.122 633.4 967.6 631.878 967.6 630 C967.6 628.122 969.122 626.6 971 626.6 C972.878 626.6 974.4 628.122 974.4 630 Z" fill="#bf9958"/>
+        <path d="M963.8 643 C963.8 644.546 962.546 645.8 961 645.8 C959.454 645.8 958.2 644.546 958.2 643 C958.2 641.454 959.454 640.2 961 640.2 C962.546 640.2 963.8 641.454 963.8 643 Z" fill="#bf9958"/>
+      </g>
+    </g>
+    <path d="M699 628 L740 628" fill="#192423" stroke="#687476" stroke-width="2"/>
+    <g clip-path="url(#clip-path-7)">
+      <path d="M733 623 L740 628 L733 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M863 628 L882 628" fill="#192423" stroke="#687476" stroke-width="2"/>
+    <g clip-path="url(#clip-path-8)">
+      <path d="M875 623 L882 628 L875 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <g>
+        <text transform="matrix(1 0 0 1 651 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Enrich</tspan></text>
+        <text transform="matrix(1 0 0 1 804 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Dilute</tspan></text>
+        <text transform="matrix(1 0 0 1 953 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Plate on R2A</tspan></text>
+      </g>
+      <g>
+        <text transform="matrix(1 0 0 1 651 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Pectin in MM</tspan></text>
+        <text transform="matrix(1 0 0 1 651 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">28 °C · 200 rpm</tspan></text>
+        <text transform="matrix(1 0 0 1 804 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">24 / 48 h samples</tspan></text>
+        <text transform="matrix(1 0 0 1 804 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Serial dilutions</tspan></text>
+        <text transform="matrix(1 0 0 1 953 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">With and without</tspan></text>
+        <text transform="matrix(1 0 0 1 953 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Amp + Sm</tspan></text>
+      </g>
+    </g>
+    <path d="M1030 628 L1070 628" fill="#192423" stroke="#687476" stroke-width="2.3"/>
+    <g clip-path="url(#clip-path-9)">
+      <path d="M1063 623 L1070 628 L1063 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text transform="matrix(1 0 0 1 1096 550)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#192423"><tspan x="0" y="0">Purify and identify isolates</tspan></text>
+    <g>
+      <g>
+        <path d="M1196 633 C1196 649.016 1178.987 662 1158 662 C1137.013 662 1120 649.016 1120 633 C1120 616.984 1137.013 604 1158 604 C1178.987 604 1196 616.984 1196 633 Z" fill="#f5ecd7" stroke="#899aa8" stroke-width="2.5"/>
+        <path d="M1196 627 C1196 641.912 1178.987 654 1158 654 C1137.013 654 1120 641.912 1120 627 C1120 612.088 1137.013 600 1158 600 C1178.987 600 1196 612.088 1196 627 Z" fill="#fcf6e8" stroke="#899aa8" stroke-width="2.5"/>
+        <path d="M1189 627 C1189 638.598 1175.121 648 1158 648 C1140.879 648 1127 638.598 1127 627 C1127 615.402 1140.879 606 1158 606 C1175.121 606 1189 615.402 1189 627 Z" fill="none" stroke="#e7d6aa" stroke-width="1.5"/>
+      </g>
+      <path d="M1134 616 L1152 611 L1141 620 L1159 615 L1148 624 L1165 619 M1167 623 L1181 620 L1171 628 L1185 626 L1175 635" fill="none" stroke="#b98a49" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g>
+        <path d="M1155.7 636 C1155.7 637.491 1154.491 638.7 1153 638.7 C1151.509 638.7 1150.3 637.491 1150.3 636 C1150.3 634.509 1151.509 633.3 1153 633.3 C1154.491 633.3 1155.7 634.509 1155.7 636 Z" fill="#b98a49"/>
+        <path d="M1141.4 634 C1141.4 635.325 1140.325 636.4 1139 636.4 C1137.675 636.4 1136.6 635.325 1136.6 634 C1136.6 632.675 1137.675 631.6 1139 631.6 C1140.325 631.6 1141.4 632.675 1141.4 634 Z" fill="#b98a49"/>
+        <path d="M1167.5 642 C1167.5 643.381 1166.381 644.5 1165 644.5 C1163.619 644.5 1162.5 643.381 1162.5 642 C1162.5 640.619 1163.619 639.5 1165 639.5 C1166.381 639.5 1167.5 640.619 1167.5 642 Z" fill="#b98a49"/>
+      </g>
+    </g>
+    <g>
+      <path d="M1281 594 L1343 594 C1346.866 594 1350 597.134 1350 601 L1350 650 C1350 653.866 1346.866 657 1343 657 L1281 657 C1277.134 657 1274 653.866 1274 650 L1274 601 C1274 597.134 1277.134 594 1281 594 Z" fill="#f7f9fa" stroke="#8b9ba7" stroke-width="2.5"/>
+      <path d="M1283 640 L1341 640" fill="#192423" stroke="#d2dce0" stroke-width="1.4"/>
+      <path d="M1283 638 C1288 638 1288 614 1293 614 C1297 614 1297 638 1302 638 C1307 638 1306 630 1311 630 M1309 638 C1315 638 1315 608 1320 608 C1325 608 1325 638 1330 638 M1328 638 C1334 638 1334 624 1338 624 L1341 637" fill="none" stroke="#6a9b79" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M1284 604 L1302 604" fill="#192423" stroke="#c8d6dc" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <g>
+      <path d="M1440 601 L1504 601 M1440 650 L1504 650" fill="#91b69d" stroke="#dce4e0" stroke-width="1.4"/>
+      <path d="M1442 611 L1450 611 C1451.105 611 1452 611.895 1452 613 L1452 620 C1452 621.105 1451.105 622 1450 622 L1442 622 C1440.895 622 1440 621.105 1440 620 L1440 613 C1440 611.895 1440.895 611 1442 611 Z" fill="#91b69d"/>
+      <path d="M1459 611 L1467 611 C1468.105 611 1469 611.895 1469 613 L1469 620 C1469 621.105 1468.105 622 1467 622 L1459 622 C1457.895 622 1457 621.105 1457 620 L1457 613 C1457 611.895 1457.895 611 1459 611 Z" fill="#91b69d"/>
+      <path d="M1476 611 L1484 611 C1485.105 611 1486 611.895 1486 613 L1486 620 C1486 621.105 1485.105 622 1484 622 L1476 622 C1474.895 622 1474 621.105 1474 620 L1474 613 C1474 611.895 1474.895 611 1476 611 Z" fill="#91b69d"/>
+      <path d="M1493 611 L1501 611 C1502.105 611 1503 611.895 1503 613 L1503 620 C1503 621.105 1502.105 622 1501 622 L1493 622 C1491.895 622 1491 621.105 1491 620 L1491 613 C1491 611.895 1491.895 611 1493 611 Z" fill="#91b69d"/>
+      <path d="M1442 630 L1450 630 C1451.105 630 1452 630.895 1452 632 L1452 639 C1452 640.105 1451.105 641 1450 641 L1442 641 C1440.895 641 1440 640.105 1440 639 L1440 632 C1440 630.895 1440.895 630 1442 630 Z" fill="#91b69d"/>
+      <path d="M1459 630 L1467 630 C1468.105 630 1469 630.895 1469 632 L1469 639 C1469 640.105 1468.105 641 1467 641 L1459 641 C1457.895 641 1457 640.105 1457 639 L1457 632 C1457 630.895 1457.895 630 1459 630 Z" fill="#91b69d"/>
+      <path d="M1476 630 L1484 630 C1485.105 630 1486 630.895 1486 632 L1486 639 C1486 640.105 1485.105 641 1484 641 L1476 641 C1474.895 641 1474 640.105 1474 639 L1474 632 C1474 630.895 1474.895 630 1476 630 Z" fill="#dbc690"/>
+      <path d="M1493 630 L1501 630 C1502.105 630 1503 630.895 1503 632 L1503 639 C1503 640.105 1502.105 641 1501 641 L1493 641 C1491.895 641 1491 640.105 1491 639 L1491 632 C1491 630.895 1491.895 630 1493 630 Z" fill="#91b69d"/>
+    </g>
+    <path d="M1208 628 L1258 628" fill="#192423" stroke="#687476" stroke-width="2"/>
+    <g clip-path="url(#clip-path-10)">
+      <path d="M1251 623 L1258 628 L1251 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M1364 628 L1419 628" fill="#192423" stroke="#687476" stroke-width="2"/>
+    <g clip-path="url(#clip-path-11)">
+      <path d="M1412 623 L1419 628 L1412 633" fill="none" stroke="#687476" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <g>
+        <text transform="matrix(1 0 0 1 1158 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Purify</tspan></text>
+        <text transform="matrix(1 0 0 1 1312 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Sequence</tspan></text>
+        <text transform="matrix(1 0 0 1 1472 696)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#192423" text-anchor="middle"><tspan x="0" y="0">Align</tspan></text>
+      </g>
+      <g>
+        <text transform="matrix(1 0 0 1 1158 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Pick and re-streak</tspan></text>
+        <text transform="matrix(1 0 0 1 1158 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">single colonies</tspan></text>
+        <text transform="matrix(1 0 0 1 1312 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Colony PCR</tspan></text>
+        <text transform="matrix(1 0 0 1 1312 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">and 16S rRNA</tspan></text>
+        <text transform="matrix(1 0 0 1 1472 722)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">Compare with</tspan></text>
+        <text transform="matrix(1 0 0 1 1472 745)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="18" fill="#516561" text-anchor="middle"><tspan x="0" y="0">the ASV6 region</tspan></text>
+      </g>
+    </g>
+    <text transform="matrix(1 0 0 1 65 882)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="15.5" fill="#576763"><tspan x="0" y="0">MM, minimal medium · NaPGA, sodium polygalacturonate · D-GalA, D-galacturonic acid · Amp + Sm, ampicillin and streptomycin · WGS, whole-genome sequencing</tspan></text>
+  </g>
+</svg>
